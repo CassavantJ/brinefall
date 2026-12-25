@@ -84,8 +84,8 @@ To host an online match for people outside your home, forward TCP port 47620 to 
 
 ## How it's made
 
-- **Art:** every model, texture and animation comes from the Python scripts in [tools/blender](tools/blender), one a model.
-  The sounds, music and lettering are made by scripts too.
+- **Art:** every model and animation comes from the Python scripts in [tools/blender](tools/blender), one a model. The
+  ground, sounds, music and lettering are made by other scripts in [tools](tools).
 - **Rules:** the simulation is plain C++ without Unreal types, in fixed point at 20 ticks a second. The same orders always
   give the same match, which is what saves and online play rely on, and thousands of matches can run without graphics for
   balance.
