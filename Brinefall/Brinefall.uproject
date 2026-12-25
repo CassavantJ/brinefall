@@ -1,0 +1,16 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "Games",
+	"Description": "Real-time strategy on a drained seabed, where the tide comes back.",
+	"Modules": [
+		{ "Name": "Brinefall", "Type": "Runtime", "LoadingPhase": "Default", "AdditionalDependencies": [ "Engine" ] }
+	],
+	"Plugins": [
+		{ "Name": "PythonScriptPlugin", "Enabled": true, "TargetAllowList": [ "Editor" ] },
+		{ "Name": "EditorScriptingUtilities", "Enabled": true, "TargetAllowList": [ "Editor" ] },
+		{ "Name": "Niagara", "Enabled": true },
+		{ "Name": "AndroidFileServer", "Enabled": false },
+		{ "Name": "ProceduralMeshComponent", "Enabled": true }
+	]
+}
